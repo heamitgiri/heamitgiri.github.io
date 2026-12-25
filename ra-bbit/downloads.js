@@ -1,7 +1,7 @@
 /* Downloads: always the newest version. No page and no link can ask for an older one. */
 window.Rabbit = (() => {
   /* Raise these at every release: they are used when the public list does not answer. */
-  const newest = { win: { v: "3.17.1", mb: 362 }, mac: { v: "3.17.1", mb: 297 } }, names = { win: "Windows", mac: "Mac" };
+  const newest = { win: { v: "3.17.2", mb: 362 }, mac: { v: "3.17.2", mb: 297 } }, names = { win: "Windows", mac: "Mac" };
   /* Write a WhatsApp number (digits only, with the country code) or an email here: the plans and the privacy page then show it. */
   const contact = { whatsapp: "", email: "" };
   if (contact.whatsapp) { contact.link = (t) => `https://wa.me/${contact.whatsapp}?text=${encodeURIComponent(t)}`; } else if (contact.email) { contact.link = (t) => `mailto:${contact.email}?subject=Ra-bbit&body=${encodeURIComponent(t)}`; }
