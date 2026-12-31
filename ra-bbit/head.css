@@ -37,3 +37,15 @@ nav.open .keep{display:flex;order:4;flex:1 0 100%;justify-content:center;min-hei
 }
 @keyframes keep{from{opacity:0;scale:.9}}
 @media (prefers-reduced-motion:reduce){nav .keep{animation:none!important}}
+
+/* Products: a small menu under its button; on phones it is part of the open menu. */
+nav .links{max-width:680px}nav.pick .links{overflow:visible}
+nav .prod{position:relative;display:flex}
+nav .pbtn{display:flex;align-items:center;gap:8px;min-height:44px;padding:10px 14px;border:0;border-radius:22px;background:none;color:inherit;font:inherit;font-size:16px;opacity:.82;cursor:pointer}nav .pbtn:hover,nav.pick .pbtn{opacity:1;background:var(--ring)}nav .pbtn:focus-visible{outline-offset:-3px}
+nav .pbtn::after{content:"";width:7px;height:7px;margin-top:-4px;border:solid currentColor;border-width:0 2px 2px 0;rotate:45deg}
+nav .menu{position:absolute;top:calc(100% + 12px);left:0;width:300px;padding:8px;border-radius:24px;background:#2b1d15;box-shadow:inset 0 0 0 1px #ffffff1c,0 24px 50px -18px #000;visibility:hidden;opacity:0;translate:0 -6px;transition:opacity .15s,translate .15s,visibility 0s .15s}
+nav.pick .menu{visibility:visible;opacity:1;translate:0 0;transition-delay:0s}nav.light .menu{background:#fff;box-shadow:inset 0 0 0 1px #1b0f0714,0 24px 50px -20px #7a3a0a8c}
+nav .menu a{display:flex;align-items:center;gap:14px;padding:10px 12px;border-radius:16px;font-weight:600;opacity:1;text-decoration:none}nav .menu img{width:40px;height:40px;border-radius:10px;flex:none}nav .menu small{display:block;font-size:14px;font-weight:400;opacity:.75}
+@media (min-width:761px) and (max-width:1000px){nav .links>a[href$="#how"],nav .links>a[href$="#features"]{display:none}}
+@media (max-width:760px){nav.open .prod{flex-direction:column}nav.open .pbtn{display:none}nav.open .menu{position:static;width:auto;padding:0 0 8px;margin-bottom:8px;background:none!important;box-shadow:none!important;border-bottom:1px solid var(--ring);border-radius:0;visibility:visible;opacity:1;translate:0 0}
+nav.open .links .menu a{min-height:64px;gap:14px;font-size:20px}}

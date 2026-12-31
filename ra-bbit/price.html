@@ -283,12 +283,12 @@ footer .wrap{gap:4px 24px}footer .brand{flex:1 0 100%;margin-bottom:6px}footer a
 }
 @media (max-width:350px){.chip>*{translate:-40px 0}nav{padding-left:10px}nav .brand{gap:7px;font-size:16px}nav .keep,.more{padding-inline:10px;font-size:16px}}
 </style>
-<link rel="stylesheet" href="head.css?v=20261225">
+<link rel="stylesheet" href="head.css?v=20261231">
 <link rel="stylesheet" href="system.css?v=20261225">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="deep" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#8f3300"/><stop offset=".5" stop-color="#f57412"/><stop offset="1" stop-color="#ffc583"/></linearGradient><clipPath id="hole"><path d="M-2000-900H4000V332H1090A190 44 0 0 1 710 332H-2000z"/></clipPath><radialGradient id="lamp"><stop stop-color="#ff8a2b" stop-opacity=".6"/><stop offset=".45" stop-color="#f0650a" stop-opacity=".19"/><stop offset="1" stop-color="#f0650a" stop-opacity="0"/></radialGradient></defs></svg>
-<nav aria-label="Main"><a class="brand" href="index.html"><img src="logo.png" alt=""><span class="nm">Ra-bbit</span></a><span class="links"><a href="index.html#how">How it works</a><a href="index.html#features">Features</a><a href="index.html#faq">Questions</a><a href="price.html" aria-current="page">Price</a><a href="versions.html">What’s new</a></span><a class="keep" href="index.html#download">Download</a><button type="button" class="more" aria-expanded="false" aria-label="Menu"></button></nav>
+<nav aria-label="Main"><a class="brand" href="index.html"><img src="logo.png" alt=""><span class="nm">Ra-bbit</span></a><span class="links"><span class="prod"><button type="button" class="pbtn" aria-expanded="false" aria-controls="products">Products</button><span class="menu" id="products"><a href="index.html"><img src="logo.png" alt=""><span>Ra&#8209;bbit<small>Browser profile manager</small></span></a><a href="share.html"><img src="share-logo.png" alt=""><span>Ra&#8209;bbit Share<small>Files between your computers</small></span></a></span></span><a href="index.html#how">How it works</a><a href="index.html#features">Features</a><a href="index.html#faq">Questions</a><a href="price.html" aria-current="page">Price</a><a href="versions.html">What’s new</a></span><a class="keep" href="index.html#download">Download</a><button type="button" class="more" aria-expanded="false" aria-label="Menu"></button></nav>
 <main>
 <section class="band out buy"><div class="wrap"><h1>5 profiles free. <span>A plan opens as many as you like.</span></h1><p class="lead">One price for one computer, however many channels you run on it.</p>
 <div class="seg" role="group" aria-label="Currency"><button type="button" data-cur="inr" aria-pressed="true">₹ Rupees</button><button type="button" data-cur="usd" aria-pressed="false">$ Dollars</button></div>
@@ -320,7 +320,7 @@ footer .wrap{gap:4px 24px}footer .brand{flex:1 0 100%;margin-bottom:6px}footer a
 <section class="band ask"><div class="wrap"><h2>Before you pay</h2><div class="faqs"><details open><summary>When do I need a plan?</summary><p>When you want a sixth profile. Up to 5 profiles you pay nothing.</p></details><details><summary>Does the price go up when I add channels?</summary><p>No. You pay for the computer, not for the number of profiles.</p></details><details><summary>Are proxies included?</summary><p>No. You buy proxies from a proxy company and add them to your profiles. Without one, websites see your own IP address.</p></details><details><summary>Can I use one plan on two computers?</summary><p>One plan is for one computer, Windows or Mac. For a second computer you need a second plan.</p></details><details><summary>How do I start a plan?</summary><p data-plans="soon">Paid plans are not open yet. Until then, start with the free version. Your profiles stay when you move to a plan.</p><p data-plans="open" hidden>Write to us and say which plan you want. Each computer gets its own 12-digit code.</p></details></div></div></section>
 <svg class="dusk" viewBox="0 0 1800 150" preserveAspectRatio="none" aria-hidden="true"><path d="M0 92C420 8 760 26 1080 62S1560 104 1800 44V151H0z" fill="#150c07"/></svg></div>
 </main>
-<footer><div class="wrap"><div class="brand"><img src="logo.png" alt="">Ra-bbit</div><a href="price.html">Price</a><a href="privacy.html">Privacy and disclaimer</a><a href="versions.html">What’s new</a></div></footer>
+<footer><div class="wrap"><div class="brand"><img src="logo.png" alt="">Ra-bbit</div><a href="share.html">Ra&#8209;bbit Share</a><a href="price.html">Price</a><a href="privacy.html">Privacy and disclaimer</a><a href="versions.html">What’s new</a></div></footer>
 <script src="downloads.js?v=3174"></script>
 <script>
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -380,6 +380,6 @@ if (Rabbit.contact.link) {
   $$(".ask4").forEach((a) => { a.textContent = "Ask for this plan"; a.removeAttribute("aria-disabled"); a.href = Rabbit.contact.link(`Hello, I would like the Ra-bbit plan for ${a.dataset.plan}.`); });
 }
 </script>
-<script src="head.js?v=20261225"></script>
+<script src="head.js?v=20261231"></script>
 </body>
 </html>

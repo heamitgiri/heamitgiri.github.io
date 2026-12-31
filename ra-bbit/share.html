@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ra-bbit Share: send files over your own WiFi</title>
+<meta name="description" content="Send files and folders straight between your Mac and Windows computers on the same WiFi. No cloud.">
+<meta name="theme-color" content="#150c07">
+<link rel="icon" href="share-logo.png"><link rel="canonical" href="https://heamitgiri.github.io/ra-bbit/share.html">
+<meta property="og:type" content="website"><meta property="og:title" content="Ra-bbit Share"><meta property="og:description" content="Send files and folders straight between your Mac and Windows computers on the same WiFi. No cloud."><meta property="og:url" content="https://heamitgiri.github.io/ra-bbit/share.html"><meta property="og:image" content="https://heamitgiri.github.io/ra-bbit/share-card.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--night:#150c07;--ink:#fff;--mute:#b9aea6;--line:#6a4b38;--orange:#ff7d1f;--face:system-ui,-apple-system,"Segoe UI Variable Display","Segoe UI",sans-serif;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:110px;background:var(--night)}
+body{margin:0;font:var(--body)/1.55 var(--face);color:var(--ink);background:var(--night);overflow-x:hidden}
+.wrap{width:100%;max-width:1200px;margin-inline:auto;padding-inline:clamp(20px,4vw,40px)}
+h1,h2,h3,p,ol{margin:0}h1,h2{letter-spacing:-.034em;line-height:1.06;text-wrap:balance}a{color:inherit}img{display:block;max-width:100%;height:auto}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:8px}
+nav{position:fixed;z-index:20;left:50%;translate:-50% 0;display:flex;align-items:center}nav a{font-size:16px;text-decoration:none}.brand{display:flex;align-items:center;font-weight:600}.more{display:none}
+@media (max-width:760px){.more{display:inline-flex}nav .keep{order:1}nav .more{order:2}nav.open{max-height:calc(100dvh - 28px);overflow-y:auto!important}}
+
+.intro{padding-top:clamp(120px,17vh,170px);text-align:center}
+.mark{width:88px;margin:0 auto 24px}.lead{margin:20px auto 0;max-width:34em;color:var(--mute);line-height:1.5;text-wrap:balance}
+.get{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:32px;scroll-margin-top:140px}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:58px;padding:12px 28px;border:1px solid transparent;font-weight:600;text-decoration:none;white-space:nowrap;transition:background-color .15s}.btn span{font-size:16px;font-weight:400;opacity:.85}
+.fine{margin-top:18px;font-size:16px;color:var(--mute);min-height:1.55em;text-wrap:balance}
+.shot{margin-top:clamp(40px,5vw,64px);border-radius:12px;overflow:hidden;box-shadow:0 0 0 1px #ffffff24,0 50px 90px -40px #000}.shot img{width:100%}
+
+.day{margin-top:clamp(64px,8vw,110px);background:#fff9f3;color:#1b0f07;--mute:#66564a;--line:#eadccf;color-scheme:light;padding-block:clamp(64px,8vw,110px)}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px clamp(32px,6vw,96px)}.two+.two{margin-top:clamp(64px,8vw,110px)}
+.rows{list-style:none;padding:0}.rows li{padding:20px 0;border-top:1px solid var(--line)}.rows li:last-child{border-bottom:1px solid var(--line)}
+.rows h3{font-size:18px;line-height:1.4}.rows p{margin-top:4px;color:var(--mute);max-width:36em}
+.num{counter-reset:n}.num li{counter-increment:n}.num h3::before{content:counter(n) ". ";color:var(--orange)}
+footer{background:var(--night);color:var(--mute);padding-block:34px;font-size:16px}footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}footer .brand{gap:10px;margin-right:auto;color:#fff;font-size:18px}footer .brand img{width:32px;border-radius:8px}footer a{text-decoration:none}footer a:hover{color:#fff}
+@media (max-width:760px){.get{flex-direction:column}.two{grid-template-columns:minmax(0,1fr)}.shot{margin-right:-20px;border-radius:12px 0 0 12px}.shot img{width:190%;max-width:none}footer .brand{flex:1 0 100%}footer a{min-height:44px;display:inline-flex;align-items:center}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+<link rel="stylesheet" href="head.css?v=20261231">
+<link rel="stylesheet" href="system.css?v=20261225">
+</head>
+<body>
+<nav aria-label="Main"><a class="brand" href="index.html"><img src="logo.png" alt=""><span class="nm">Ra-bbit</span></a><span class="links"><span class="prod"><button type="button" class="pbtn" aria-expanded="false" aria-controls="products">Products</button><span class="menu" id="products"><a href="index.html"><img src="logo.png" alt=""><span>Ra&#8209;bbit<small>Browser profile manager</small></span></a><a href="share.html" aria-current="page"><img src="share-logo.png" alt=""><span>Ra&#8209;bbit Share<small>Files between your computers</small></span></a></span></span><a href="index.html#how">How it works</a><a href="index.html#features">Features</a><a href="index.html#faq">Questions</a><a href="price.html">Price</a><a href="versions.html">What’s new</a></span><a class="keep" href="#download">Download</a><button type="button" class="more" aria-expanded="false" aria-label="Menu"></button></nav>
+<main>
+<header class="intro"><div class="wrap">
+<img class="mark" src="share-logo.png" width="88" height="88" alt="">
+<h1>Ra&#8209;bbit Share</h1>
+<p class="lead">Send files and folders straight between your Mac and Windows computers on the same WiFi. No cloud.</p>
+<div class="get" id="download">
+<a class="btn" data-end="mac-arm64.dmg" href="https://github.com/heamitgiri/ra-bbit-share-updates/releases/latest/download/Ra-bbit-Share-mac-arm64.dmg">Mac, Apple Silicon <span></span></a>
+<a class="btn" data-end="mac-x64.dmg" href="https://github.com/heamitgiri/ra-bbit-share-updates/releases/latest/download/Ra-bbit-Share-mac-x64.dmg">Mac, Intel <span></span></a>
+<a class="btn" data-end="windows-setup.exe" href="https://github.com/heamitgiri/ra-bbit-share-updates/releases/latest/download/Ra-bbit-Share-windows-setup.exe">Windows <span></span></a>
+</div>
+<p class="fine" id="version">These links always give the newest version.</p>
+<div class="shot"><img src="share-app.webp" width="2360" height="1480" alt="Ra-bbit Share showing two paired computers, both online, and a place to drop files"></div>
+</div></header>
+<div class="day"><div class="wrap">
+<section class="two"><h2>What it does</h2><ul class="rows">
+<li><h3>Sends large files and whole folders</h3><p>They go straight from one computer to the other over your WiFi.</p></li>
+<li><h3>Continues after a break</h3><p>If the WiFi drops or a computer restarts, the transfer goes on when both are back.</p></li>
+<li><h3>Keeps folders the same</h3><p>Turn on Auto-Sync to keep one folder up to date on two computers.</p></li>
+<li><h3>Works with phones</h3><p>Scan a QR code with an Android phone or iPhone. The phone needs no app.</p></li>
+</ul></section>
+<section class="two"><h2>How to start</h2><ol class="rows num">
+<li><h3>Install it on each computer</h3><p>On a Mac, move it to Applications and open it from there.</p></li>
+<li><h3>Sign in</h3><p>Enter the 6-digit code from your email, then the 12-digit code from the owner. Each new computer needs its own code.</p></li>
+<li><h3>Pair your computers</h3><p>With both on the same WiFi, choose Find Devices and type the code shown on the other screen.</p></li>
+</ol></section>
+<section class="two"><h2>If your computer shows a warning</h2><ul class="rows">
+<li><h3>Mac</h3><p>Apple has not checked this app. Choose Done, then open System Settings, Privacy &amp; Security and choose Open Anyway.</p></li>
+<li><h3>Windows</h3><p>Microsoft has not checked this app. Choose More info, then Run anyway.</p></li>
+</ul></section>
+</div></div>
+</main>
+<footer><div class="wrap"><div class="brand"><img src="logo.png" alt="">Ra-bbit</div><a href="share.html" aria-current="page">Ra&#8209;bbit Share</a><a href="price.html">Price</a><a href="privacy.html">Privacy and disclaimer</a><a href="versions.html">What’s new</a></div></footer>
+<script>
+/* The links above always point to the newest release by themselves. This only adds its number and sizes. */
+(async () => {
+  const phone = /Android|iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+  const line = document.querySelector("#version"), links = [...document.querySelectorAll("[data-end]")];
+  const mine = phone ? "" : /Macintosh/.test(navigator.userAgent) ? "mac-arm64.dmg" : /Windows/.test(navigator.userAgent) ? "windows-setup.exe" : "";
+  links.forEach((a) => a.classList.toggle("main", a.dataset.end === mine));
+  if (phone) line.textContent = "Open this page on your computer to install it.";
+  try {
+    const res = await fetch("https://api.github.com/repos/heamitgiri/ra-bbit-share-updates/releases/latest", { signal: AbortSignal.timeout(5000) }); if (!res.ok) return;
+    const r = await res.json();
+    links.forEach((a) => { const f = r.assets.find((x) => x.name.endsWith(a.dataset.end)); if (f) a.querySelector("span").textContent = Math.round(f.size / 1e6) + " MB"; });
+    const v = `Version ${r.tag_name.slice(1)}, ${new Date(r.published_at).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}`;
+    line.textContent = phone ? `${line.textContent} ${v}.` : v;
+  } catch { /* the download links work without it */ }
+})();
+</script>
+<script src="downloads.js?v=3174"></script>
+<script src="head.js?v=20261231"></script>
+</body>
+</html>

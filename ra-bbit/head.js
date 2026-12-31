@@ -19,3 +19,13 @@
   nav.querySelector(".more").addEventListener("click", ask); document.addEventListener("click", ask);
   draw();
 })();
+/* Products */
+(() => {
+  const nav = document.querySelector("nav[aria-label=Main]"), b = nav.querySelector(".pbtn"); if (!b) return;
+  const set = (on) => { nav.classList.toggle("pick", on); b.setAttribute("aria-expanded", on); };
+  b.addEventListener("click", () => set(!nav.classList.contains("pick")));
+  document.addEventListener("click", (e) => { if (!e.target.closest(".prod") || e.target.closest(".menu a")) set(false); });
+  nav.addEventListener("focusout", (e) => { if (e.relatedTarget && !e.relatedTarget.closest(".prod")) set(false); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && nav.classList.contains("pick")) { set(false); b.focus(); } });
+  addEventListener("scroll", () => { if (nav.classList.contains("small")) set(false); }, { passive: true });
+})();
